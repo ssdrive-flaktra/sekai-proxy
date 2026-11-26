@@ -113,6 +113,7 @@ def json_default(value: Any) -> Any:
 
 def log_plaintext(direction: str, request_id: str, value: Any) -> None:
     rendered = json.dumps(
+        value,
         ensure_ascii=False,
         indent=2,
         default=json_default,
